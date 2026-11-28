@@ -11,7 +11,7 @@ Claude Code · Codex · Cursor. Local files. No account. No runtime dependencies
 ## Start with something you remember saying
 
 ```sh
-uvx --from transcripto==0.3.1 transcripto ask "retry"
+uvx --from transcripto==0.3.2 transcripto ask "retry"
 ```
 
 Replace `retry` with a word you remember using. `ask` searches messages identified
@@ -27,28 +27,28 @@ and its recorded work. This also works when search matches a word variant
 You can also search replay directly:
 
 ```sh
-uvx --from transcripto==0.3.1 transcripto replay "retry"
+uvx --from transcripto==0.3.2 transcripto replay "retry"
 
 # Or open your latest human session:
-uvx --from transcripto==0.3.1 transcripto
+uvx --from transcripto==0.3.2 transcripto
 ```
 
 Replay puts your request, tool calls and recorded results in order. Failed edits
 stay failed. Missing results stay unknown. Status describes tool execution,
 not whether the task was done correctly.
 
-Or install with `python3 -m pip install transcripto==0.3.1`, then run
+Or install with `python3 -m pip install transcripto==0.3.2`, then run
 `transcripto ask "retry"`. Requires Python 3.9 or newer.
 
 ## Try the stranger flow without your transcripts
 
 The bundled public example is synthetic. It works in an isolated home and does
-not depend on agent dotfiles. From a clone, replace `transcripto==0.3.1` with `.`
+not depend on agent dotfiles. From a clone, replace `transcripto==0.3.2` with `.`
 to test your checkout:
 
 ```sh
 INSTALL="$(mktemp -d)"
-python3 -m pip install --no-deps --target "$INSTALL" transcripto==0.3.1
+python3 -m pip install --no-deps --target "$INSTALL" transcripto==0.3.2
 export HOME="$(mktemp -d)"
 transcripto() { PYTHONPATH="$INSTALL" python3 -m transcripto "$@"; }
 
@@ -97,7 +97,7 @@ succeeded check, Cursor an unknown missing result.
 ### Offline flight card
 
 ```sh
-transcripto quickstart --wheel /absolute/path/to/transcripto-0.3.1-py3-none-any.whl
+transcripto quickstart --wheel /absolute/path/to/transcripto-0.3.2-py3-none-any.whl
 ```
 
 Prints install, `import-lab`, search, and reopen commands for a built wheel

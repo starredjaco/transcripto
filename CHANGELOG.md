@@ -1,5 +1,10 @@
 # Changes
 
+## 0.3.2 · the PyPI page shows a stranger flow that works
+
+- The "Try the stranger flow" block installs the published package. In 0.3.1 it installed `.`, which fails for anyone who read the PyPI page without a clone.
+- `replay` and `ask` say when a path is missing or the index is empty, instead of reporting no matches.
+
 ## 0.3.1 · Codex cost by session folder
 
 - `cost` now prices recorded Codex token counters alongside Claude Code. It groups each Codex session by `session_meta.cwd`, counts typed turns through the replay authorship filter, labels a session started in the home directory `(home folder, no project)`, and shows folders with zero typed decisions as `n/a` per decision. Large Codex rollouts stream with an 8 MiB line limit. Oversized compaction and tool-output records are skipped and counted separately; any other oversized record makes the file `INCOMPLETE` and excludes it from totals.
